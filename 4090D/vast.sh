@@ -10,9 +10,11 @@ Test completed successfully.
 
 # --price_gpu:  per gpu rental price in $/hour
 vastai list machine 142279 --discount_rate 0.2 --price_gpu 0.49 --price_min_bid 0.39 --price_disk 0.20 --price_inetu 0.009 --price_inetd 0.006 --vol_size 1200 --vol_price 0.20  --duration 6month
-vastai list machine 142279 --discount_rate 0.2 --price_gpu 0.59 --price_min_bid 0.49 --price_disk 0.20 --price_inetu 0.009 --price_inetd 0.006 --vol_size 1200 --vol_price 0.20  --duration 6month
-vastai list machine 142279 --discount_rate 0.2 --price_gpu 0.69 --price_min_bid 0.49 --price_disk 0.20 --price_inetu 0.009 --price_inetd 0.006 --vol_size 1200 --vol_price 0.20  --duration 6month
-vastai list machine 142279 --discount_rate 0.2 --price_gpu 9.69 --price_min_bid 0.49 --price_disk 0.20 --price_inetu 0.009 --price_inetd 0.006 --vol_size 1200 --vol_price 0.20  --duration 1month
+vastai list machine 142279 --discount_rate 0.2 --price_gpu 0.54 --price_min_bid 0.47 --price_disk 0.20 --price_inetu 0.009 --price_inetd 0.006 --vol_size 1200 --vol_price 0.20  --duration 12month
+vastai list machine 142279 --discount_rate 0.2 --price_gpu 0.59 --price_min_bid 0.44 --price_disk 0.20 --price_inetu 0.009 --price_inetd 0.006 --vol_size 1200 --vol_price 0.20  --duration 12month
+vastai list machine 142279 --discount_rate 0.2 --price_gpu 0.69 --price_min_bid 0.44 --price_disk 0.20 --price_inetu 0.009 --price_inetd 0.006 --vol_size 1200 --vol_price 0.20  --duration 12month
+vastai list machine 142279 --discount_rate 0.2 --price_gpu 0.99 --price_min_bid 0.44 --price_disk 0.20 --price_inetu 0.009 --price_inetd 0.006 --vol_size 1200 --vol_price 0.20  --duration 12month
+vastai list machine 142279 --discount_rate 0.2 --price_gpu 9.69 --price_min_bid 0.44 --price_disk 0.20 --price_inetu 0.009 --price_inetd 0.006 --vol_size 1200 --vol_price 0.20  --duration 12month
 --end_date 1784721600
 vastai unlist machine 142279
 
@@ -22,8 +24,8 @@ vastai cleanup machine 142279
 vastai delete machine ????
 
 # https://docs.vast.ai/host/cli/schedule-maint
-date +%s
-vastai schedule maint 142279 --sdate 1791406700 --duration 2 --maintenance_category power
+date -d "+60 minutes" +%s
+vastai schedule maint 142279 --sdate 1796309734 --duration 2 --maintenance_category software
 vastai show maints -i 142279
 vastai cancel maint 142279
 
