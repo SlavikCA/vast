@@ -1,3 +1,5 @@
+# 2026-Dec earned $2600
+
 vastai show machine 142279
   #  ID      #gpus  gpu_name   disk  hostname  driver     reliab  veri      ip              geoloc              reports  gpuD_$/h  gpuI$/h  rdisc  netu_$/TB  netd_$/TB  occup
   1  142279  2      RTX_4090D  1574  vast4090  610.43.02  0.9942  verified  104.63.172.143  South_Carolina,_US  -        0.60      0.20     0.35   6.14       4.10       x_x_
@@ -71,23 +73,24 @@ vastai search offers "verified=true gpu_name notin [Q_RTX_8000,A40] num_gpus=1 g
 
 
 slavik@vast4090:~$ nvidia-smi
-Sat Oct 24 15:07:29 2026       
+Thu Dec 24 04:22:21 2026       
 +-----------------------------------------------------------------------------------------+
-| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
+| NVIDIA-SMI 620.70.06              KMD Version: 620.70.06     CUDA UMD Version: 13.5     |
 +-----------------------------------------+------------------------+----------------------+
 | GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
 | Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
 |   0  NVIDIA GeForce RTX 4090 D      On  |   00000000:01:00.0 Off |                  Off |
-|  0%   37C    P8             37W /  425W |       1MiB /  49140MiB |      0%      Default |
+|  0%   39C    P8             31W /  425W |       4MiB /  49140MiB |      0%      Default |
 |                                         |                        |                  N/A |
 +-----------------------------------------+------------------------+----------------------+
 |   1  NVIDIA GeForce RTX 4090 D      On  |   00000000:02:00.0 Off |                  Off |
-| 30%   43C    P0             47W /  425W |   17524MiB /  49140MiB |      0%      Default |
+| 63%   62C    P0            240W /  425W |   32188MiB /  49140MiB |     43%      Default |
 |                                         |                        |                  N/A |
 +-----------------------------------------+------------------------+----------------------+
 
 
+
 slavik@vast4090:~$ uname -r
-6.8.0-142-generic
+6.8.0-155-generic
